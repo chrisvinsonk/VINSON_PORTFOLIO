@@ -224,7 +224,7 @@ export default function App() {
               </div>
               <div className="contact-row">
                 <div className="lbl">LinkedIn</div>
-                <div className="val"><a href="https://www.linkedin.com/in/vinsonjosk/" target="_blank" rel="noopener noreferrer" style={{color:'var(--deep)',textDecoration:'underline'}}>linkedin.com/in/vinsonjosk</a></div>
+                <div className="val"><a href="https://www.linkedin.com/in/vinsonjosk/" target="_blank" rel="noopener noreferrer" style={{color:'var(--gold)',textDecoration:'underline'}}>linkedin.com/in/vinsonjosk</a></div>
               </div>
               <div className="contact-cta">
                 <a className="btn btn-primary" href="https://www.linkedin.com/in/vinsonjosk/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>

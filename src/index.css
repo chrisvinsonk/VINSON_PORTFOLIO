@@ -14,7 +14,8 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-snap-type: y mandatory; }
+section { scroll-snap-align: start; scroll-margin-top: 72px; }
 body {
   font-family: var(--sans);
   background: var(--ivory);
